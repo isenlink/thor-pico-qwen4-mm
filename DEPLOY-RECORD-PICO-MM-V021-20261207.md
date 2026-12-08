@@ -9,6 +9,9 @@
   - 完整归档压缩包（`<build-host>`）：`<build-host>/Thor-pico-v021-mm-20261207/Thor-pico-v021-mm-release-20261207.tar.gz`
 - **板上运行目录（`Thor`）**：`<board-data>/qwen4-pico/`
 - **服务端口与对外模型名**：`http://<board>:8080`（`served_model_name = qwen4-35b`）
+- **上游技术渊源（按时间脉络）**：
+  - 源起 [`blaesus/dsgx10`](https://github.com/blaesus/dsgx10) → 核心源头 [`Picom-code/pico-dgx-ds4`](https://github.com/Picom-code/pico-dgx-ds4)（`Fork of blaesus/dsgx10`，4× DGX Spark DeepSeek V4.1 Flash 纯 CUDA 零框架引擎，支持 1M 上下文与图像）→ 本项目直接上游 [`tu95/pico-thor-qwen4`](https://github.com/tu95/pico-thor-qwen4)（`v0.2.1` commit `d652f99`，原作者明确致谢参考 `pico-dgx-ds4` 架构针对 Thor `sm_110a` 深度定制）。
+  - 本方案在 `tu95/pico-thor-qwen4 v0.2.1` 上通过外置自研 `qwen4-vision-worker` 实现多模态；社区另有一份原生纯 CUDA ViT 方案 PR [`tu95/pico-thor-qwen4#2`](https://github.com/tu95/pico-thor-qwen4/pull/2)（`9penny`），两者技术对比详见同目录 [`PICO-MULTIMODAL-COMPARISON-20261208.md`](PICO-MULTIMODAL-COMPARISON-20261208.md)。
 
 ---
 
