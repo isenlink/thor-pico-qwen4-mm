@@ -1,6 +1,6 @@
 # pico-thor-qwen4 — Autonomous Agent Deployment Playbook (NVIDIA DRIVE Thor)
 
-> This document is designed to be fetched and executed directly by a Coding Agent (**Claude Code / <toolchain-agent> / OpenClaw / Cursor**) running on an **NVIDIA DRIVE Thor** (`sm_110a`, 64 GiB unified memory) machine. Execute every step in order, verify every check, and report final health, memory headroom, and benchmark numbers to the user.
+> This document is designed to be fetched and executed directly by a Coding Agent (**Claude Code / Codex / OpenClaw / Cursor**) running on an **NVIDIA DRIVE Thor** (`sm_110a`, 64 GiB unified memory) machine. Execute every step in order, verify every check, and report final health, memory headroom, and benchmark numbers to the user.
 
 ---
 

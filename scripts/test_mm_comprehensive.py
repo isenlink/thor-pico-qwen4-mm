@@ -111,7 +111,7 @@ print(f"orig={osize} sent={rsize} wall={dt:.2f}s usage={u}")
 print("reply:", txt[:300].replace("\n", " "))
 
 print("\n=== 2. Real Scene Photo (cmp_kitchen.jpg) ===")
-b64_scene, osize2, rsize2 = b64_file("<build-host>/xiaoya-comic-20261023/montage/cmp_kitchen.jpg", 1024)
+b64_scene, osize2, rsize2 = b64_file("<build-host>/<test-assets>/cmp_kitchen.jpg", 1024)
 dt, u, txt = call_oai([{"role": "user", "content": [
     {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64_scene}"}},
     {"type": "text", "text": "简要描述这张图中展示的场景、人物特征和构图特点。"}
