@@ -8,6 +8,13 @@
 
 **测试机：Thor（sm_110a）——2026-12-07 测试完成**（部署档案：[`DEPLOY-RECORD-PICO-MM-V021-20261207.md`](DEPLOY-RECORD-PICO-MM-V021-20261207.md)）。
 
+> **★ 当前最新部署线（2026-12-10）：`pico-qwen4 v0.6.0` + CU13.5U1 全栈** ——
+> 单原生 C++20 二进制（HTTP/SSE + 内置 Web UI，零 Python）+ 引擎内置 27L BF16 ViT
+> （**不再依赖 TensorRT**）+ FP8 DFlash2 + 4×262K，生产验收全绿。
+> 组件/加载方式/踩坑（含 `PICO_HC4_L2_PIN=0` 与 620.52 compat 的 L2 冲突根因）见
+> [`DEPLOY-RECORD-PICO-V060-CU135U1-20261210.md`](DEPLOY-RECORD-PICO-V060-CU135U1-20261210.md)。
+> 下文 v0.2.1 三进程（TRT vision-worker）形态保留为历史线。
+
 ## 实测速度（Thor · 4 slots × 262,144 ctx · FP8 DFlash2）
 
 | 测试场景 | 输出长度 | 实测解码速度 | 备注 |
@@ -61,7 +68,8 @@
 ├── patches/                  # patch_v021.py（引擎）+ patch_v021_srv.py（服务端）+ 完整 git diff
 ├── scripts/                  # start-pico.sh 启动 + accept_v021.py 验收 + 测试/压测脚本
 ├── thor-pico-v021-mm-release-20261207.tar.gz   # 完整归档（release-archive/ + SHA256SUMS）
-├── DEPLOY-RECORD-PICO-MM-V021-20261207.md      # 部署与验收档案
+├── DEPLOY-RECORD-PICO-MM-V021-20261207.md      # 部署与验收档案（v0.2.1 三进程历史线）
+├── DEPLOY-RECORD-PICO-V060-CU135U1-20261210.md # ★ 当前最新部署线（v0.6.0 单二进制 + CU13.5U1）
 ├── NOT-REDISTRIBUTED.md      # 外部自备件清单 + 溯源链
 └── SHA256SUMS.txt            # 全件校验
 ```
