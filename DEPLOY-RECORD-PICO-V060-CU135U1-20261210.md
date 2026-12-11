@@ -10,6 +10,15 @@
 > **上游**：[tu95/pico-thor-qwen4](https://github.com/tu95/pico-thor-qwen4) v0.6.0
 > （2026-12-10 发布，Prefill Wave-6 + Pure-C++ 单二进制 + 内置 Web UI）。
 > 上游渊源链不变：blaesus/dsgx10 → Picom-code/pico-dgx-ds4 → tu95/pico-thor-qwen4。
+>
+> **★ 预构建引擎 Release（2026-12-11 新增）**：本仓
+> [Release `v0.6.0-cu135u1-thor`](https://github.com/isenlink/thor-pico-qwen4-mm/releases/tag/v0.6.0-cu135u1-thor)
+> 挂有引擎二进制 + Web UI + 部署脚本打包件
+> `pico-v060-cu135u1-engine-web-scripts.tar.gz`（43,511,881 B，sha256
+> `10f638dac2b332935f72525e1cff52bcd4addc04fa3a271d6c029c6d098c2bfd`；
+> 内含 `build/pico-qwen4` sha256 `fb412df9…` 与板上现役件逐字节一致，
+> 另附上游官方构建 `build/pico-qwen4.official` 作对照）。
+> 按 `NOT-REDISTRIBUTED.md` 口径，CUDA 运行库/compat 不随 Release 分发。
 
 ---
 
