@@ -1,5 +1,13 @@
 # thor-pico-qwen4-mm — pico-qwen4 生产部署线（NVIDIA DRIVE Thor, 纯 CUDA C++）
 
+> ⚠️ **本仓已归档（2026-12-11），只读。** Qwen4-35B-A3B 生产部署线已完结——最终交付 =
+> [Release `v0.6.0-cu135u1-thor`](https://github.com/isenlink/thor-pico-qwen4-mm/releases/tag/v0.6.0-cu135u1-thor)
+> （预构建引擎二进制 + Web UI + 部署脚本，sha256 `10f638da…`，引擎件与生产现役逐字节一致）。
+> 现役生产部署与后续演进见 **[isenlink/thor-edge-llm-cu13-trt](https://github.com/isenlink/thor-edge-llm-cu13-trt)**。
+> 本仓内容（部署档案、历史线记录、License）保持原样可供查阅与下载。
+
+---
+
 > **一句话**：NVIDIA DRIVE Thor（sm_110a）上 **Qwen4-35B-A3B-NVFP4 + FP8 DFlash2 + 原生视觉**的**生产级部署仓**。
 > 现役形态 = 上游 [`tu95/pico-thor-qwen4`](https://github.com/tu95/pico-thor-qwen4) **v0.6.0 单原生 C++20 二进制**
 > （HTTP/SSE + 内置 Web UI，零 Python，引擎内置 27L BF16 ViT，**不依赖 TensorRT**）+ CU13.5U1 全栈底座，4×262K 上下文。
